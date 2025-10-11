@@ -90,3 +90,27 @@ while start < end:
     start += 1
     end -= 1
 print(l)
+#remove element
+def removeElement(self, nums: List[int], val: int) -> int:
+        m=[]
+        for i in nums:
+            if i!=val:
+                m.append(i)
+        nums[:]=m[:]
+#remove duplicates
+def removeDuplicates(self, nums: List[int]) -> int:
+        if not nums:
+            return 0
+        i=0
+        for j in range(len(nums)):
+                if nums[j]!=nums[i]:
+                    i+=1
+                    nums[i]=nums[j]
+        return i+1
+
+def checkIfExist(self, arr: List[int]) -> bool:
+        for i in range(len(arr)):
+            for j in range(len(arr)):
+                if i != j and arr[i] == 2 * arr[j]:
+                    return True
+        return False
